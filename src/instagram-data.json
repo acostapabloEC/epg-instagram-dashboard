@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-20",
   "topMedia": [
     {
       "date": "2025-01-22",
@@ -15,19 +15,6 @@
       "engRate": 0
     },
     {
-      "date": "2026-07-02",
-      "type": "Photo",
-      "caption": "15 years ago I started this company from a desk in my basement. I had just lost my job. My accounts were frozen, my deferred money was gone, and I had 18 months ahead of me where I couldn’t pay my mortgage.",
-      "likes": 13271,
-      "comments": 112,
-      "shares": 2467,
-      "saves": 649,
-      "views": 54815,
-      "reach": 53970,
-      "engagement": 18603,
-      "engRate": 34.47
-    },
-    {
       "date": "2026-04-05",
       "type": "Reel",
       "caption": "If you cannot spend an entire weekend with just your spouse and be completely content, you might want to think about that.  My wife and I ca",
@@ -41,6 +28,32 @@
       "engRate": 8.15
     },
     {
+      "date": "2026-07-02",
+      "type": "Photo",
+      "caption": "15 years ago I started this company from a desk in my basement. I had just lost my job. My accounts were frozen, my deferred money was gone, and I had 18 months ahead of me where I couldn’t pay my mortgage.",
+      "likes": 13271,
+      "comments": 112,
+      "shares": 2467,
+      "saves": 649,
+      "views": 54815,
+      "reach": 53970,
+      "engagement": 18603,
+      "engRate": 34.47
+    },
+    {
+      "date": "2026-12-16",
+      "type": "Carousel",
+      "caption": "I’m 55 now, and almost every good thing in my life came right after something went wrong.\n\nI sold Jeeps to pay for college. That’s where I met my wife. She called the dealership to swap a manual Volkswagen she couldn’t drive, and my dad asked me if I was going to sell her a car or marry her.\n\nAt 35 I was running a $150 million/year office. At 40 I got fired. My accounts were frozen and my deferred comp was gone. For about 18 months I couldn’t pay the mortgage, and I borrowed from my in-laws to buy Christmas presents.\n\nSo I started over in my basement with a $125 desk from Staples and a phone.\n\nIn 2017 we lost about a quarter of our revenue in one year without losing a client. 3 years later, COVID hit and revenue fell off a cliff again. I took a loan and built a second office. It paid off, and 2026 is the best year we’ve ever had.\n\nI bought my first Ferrari at 52 and started racing at 53. This year I watched my oldest son get married, and I finally started taking my health as seriously as my business.\n\nNone of the good years came from avoiding the bad ones. I got knocked down more times than these slides show, and every time the decision to get back up got made on the worst day, long before I felt ready.\n\nIf you’re in one of those years right now, write down what you’d do tomorrow if you weren’t scared. Then go do the first piece of it.",
+      "likes": 9455,
+      "comments": 364,
+      "shares": 1705,
+      "saves": 2505,
+      "views": 158122,
+      "reach": 95934,
+      "engagement": 14225,
+      "engRate": 0.148279
+    },
+    {
       "date": "2025-06-20",
       "type": "Reel",
       "caption": "Everybody wants success - until it’s time to put in the work.  At Elite, we don’t just talk leadership - we live it. Behind every win is gri",
@@ -52,19 +65,6 @@
       "reach": 121762,
       "engagement": 13048,
       "engRate": 0
-    },
-    {
-      "date": "2026-04-19",
-      "type": "Reel",
-      "caption": "People want to argue with me about this. So let me defend my pick. If I could only keep one Ferrari, it would be the 458. Not the 296. Not the 488. The 458.",
-      "likes": 5195,
-      "comments": 219,
-      "shares": 1405,
-      "saves": 817,
-      "views": 316997,
-      "reach": 229697,
-      "engagement": 7729,
-      "engRate": 3.36
     }
   ],
   "monthly": [
@@ -259,12 +259,12 @@
     },
     {
       "month": "2026-12",
-      "eng": 8978,
-      "views": 199517,
-      "likes": 4125,
-      "shares": 2675,
-      "saves": 1859,
-      "newFollowers": 430
+      "eng": 36026,
+      "views": 649601,
+      "likes": 21334,
+      "shares": 6019,
+      "saves": 7244,
+      "newFollowers": 3217
     }
   ],
   "derived": {
